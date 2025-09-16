@@ -232,10 +232,10 @@ const App: FC = () => {
                     </div>
                 </div>
                 <div className="mt-3 flex justify-center md:justify-start gap-4">
-                     <a href={cvData.contact.linkedin} target="_blank" rel="noopener noreferrer" className="text-slate-500 hover:text-sky-600 transition-colors">
+                     <a href={cvData.contact.linkedin} target="https://www.linkedin.com/in/rahmadikaa/" rel="noopener noreferrer" className="text-slate-500 hover:text-sky-600 transition-colors">
                         <LinkedInIcon />
                     </a>
-                    <a href={cvData.contact.github} target="_blank" rel="noopener noreferrer" className="text-slate-500 hover:text-sky-600 transition-colors">
+                    <a href={cvData.contact.github} target="https://github.com/rahmadikaaa" rel="noopener noreferrer" className="text-slate-500 hover:text-sky-600 transition-colors">
                         <GitHubIcon />
                     </a>
                 </div>
